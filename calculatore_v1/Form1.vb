@@ -428,7 +428,7 @@
         End If
     End Sub
     Private Sub Form1_KeyDown(sender As Object, e As KeyEventArgs) Handles MyBase.KeyDown
-        If (e.KeyCode = Keys.W) Then
+        If (e.KeyCode = Keys.W Or e.KeyCode = Keys.Escape) Then
             start_button()
             e.Handled = False
         ElseIf (e.KeyCode = Keys.D1 Or e.KeyCode = Keys.NumPad1) Then
@@ -515,7 +515,7 @@
         ElseIf (e.KeyCode = Keys.S And Btncon.Enabled) Then
             op_func("_")
             e.Handled = False
-        ElseIf (e.KeyCode = Keys.Oemplus Or e.Shift) Then
+        ElseIf (e.KeyCode = Keys.Oemplus) Then
             If (Btncal.Enabled) Then
                 cal_func()
                 e.Handled = False
@@ -547,7 +547,9 @@
     Protected Overrides Function ProcessCmdKey(ByRef msg As Message, keyData As Keys) As Boolean
         Select Case keyData
             Case Keys.Enter
-                start_button()
+                If (Btncal.Enabled) Then
+                    cal_func()
+                End If
                 Return True
 
             Case Keys.Space
