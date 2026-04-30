@@ -96,7 +96,7 @@ Partial Class Form1
         Me.Btn9.BackColor = System.Drawing.Color.Gray
         Me.Btn9.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Btn9.ForeColor = System.Drawing.Color.White
-        Me.Btn9.Location = New System.Drawing.Point(128, 239)
+        Me.Btn9.Location = New System.Drawing.Point(128, 241)
         Me.Btn9.Name = "Btn9"
         Me.Btn9.Size = New System.Drawing.Size(50, 50)
         Me.Btn9.TabIndex = 4
@@ -419,7 +419,7 @@ Partial Class Form1
         Me.Lblnum1.BackColor = System.Drawing.Color.White
         Me.Lblnum1.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Lblnum1.ForeColor = System.Drawing.Color.Green
-        Me.Lblnum1.Location = New System.Drawing.Point(20, 9)
+        Me.Lblnum1.Location = New System.Drawing.Point(18, 10)
         Me.Lblnum1.Name = "Lblnum1"
         Me.Lblnum1.Size = New System.Drawing.Size(82, 50)
         Me.Lblnum1.TabIndex = 25
@@ -443,6 +443,7 @@ Partial Class Form1
         Me.ClientSize = New System.Drawing.Size(817, 537)
         Me.Controls.Add(Me.Content)
         Me.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.KeyPreview = True
         Me.Name = "Form1"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "Form1"

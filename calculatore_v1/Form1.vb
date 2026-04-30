@@ -5,6 +5,9 @@
         Controle_button()
     End Sub
     Private Sub Btnon_Click(sender As Object, e As EventArgs) Handles Btnon.Click
+        start_button()
+    End Sub
+    Sub start_button()
         ni = 1
         Dim txt = Btnon.Text
         If (txt = "Off") Then
@@ -27,7 +30,6 @@
             Lblcal.Text = ""
             Controle_button()
         End If
-
     End Sub
     Sub Controle_button()
         Number_button(0)
@@ -173,6 +175,13 @@
     End Sub
 
     Private Sub Btnbac_Click(sender As Object, e As EventArgs) Handles Btnbac.Click
+        back_button_func()
+    End Sub
+
+    Private Sub Btnnex_Click(sender As Object, e As EventArgs) Handles Btnnex.Click
+        next_button_func()
+    End Sub
+    Sub back_button_func()
         Lblres.BackColor = Color.White
         Lblres.ForeColor = Color.Black
         If (ni > 1) Then
@@ -200,8 +209,7 @@
             End If
         End If
     End Sub
-
-    Private Sub Btnnex_Click(sender As Object, e As EventArgs) Handles Btnnex.Click
+    Sub next_button_func()
         Lblres.BackColor = Color.White
         Lblres.ForeColor = Color.Black
         If (ni < 3) Then
@@ -254,152 +262,109 @@
         End If
     End Sub
     Private Sub Btnmod_Click(sender As Object, e As EventArgs) Handles Btnmod.Click
-        Lblcal.Text = Btnmod.Text
+        op_func(Btnmod.Text)
+    End Sub
+    Sub op_func(ByVal t As String)
+        Lblcal.Text = t
         clear_button(1)
     End Sub
-
     Private Sub Btndiv_Click(sender As Object, e As EventArgs) Handles Btndiv.Click
-        Lblcal.Text = Btndiv.Text
-        clear_button(1)
+        op_func(Btndiv.Text)
     End Sub
 
     Private Sub Btnmul_Click(sender As Object, e As EventArgs) Handles Btnmul.Click
-        Lblcal.Text = Btnmul.Text
-        clear_button(1)
+        op_func(Btnmul.Text)
     End Sub
 
     Private Sub Btnsup_Click(sender As Object, e As EventArgs) Handles Btnsup.Click
-        Lblcal.Text = Btnsup.Text
-        clear_button(1)
+        op_func(Btnsup.Text)
     End Sub
 
     Private Sub Btnadd_Click(sender As Object, e As EventArgs) Handles Btnadd.Click
-        Lblcal.Text = Btnadd.Text
-        clear_button(1)
+        op_func(Btnadd.Text)
     End Sub
 
     Private Sub Btnexp_Click(sender As Object, e As EventArgs) Handles Btnexp.Click
-        Lblcal.Text = Btnexp.Text
-        clear_button(1)
+        op_func(Btnexp.Text)
     End Sub
 
     Private Sub Btnind_Click(sender As Object, e As EventArgs) Handles Btnind.Click
-        Lblcal.Text = Btnind.Text
-        clear_button(1)
+        op_func(Btnind.Text)
     End Sub
 
     Private Sub Btncon_Click(sender As Object, e As EventArgs) Handles Btncon.Click
-        Lblcal.Text = "_"
-        clear_button(1)
+        op_func("_")
     End Sub
 
     Private Sub Btn7_Click(sender As Object, e As EventArgs) Handles Btn7.Click
-        clear_button(1)
-        If (ni = 1) Then
-            Lblnum1.Text += Btn7.Text
-        Else
-            Lblnum2.Text += Btn7.Text
-        End If
+        number_button_event(Btn7.Text)
     End Sub
 
     Private Sub Btn8_Click(sender As Object, e As EventArgs) Handles Btn8.Click
-        clear_button(1)
-        If (ni = 1) Then
-            Lblnum1.Text += Btn8.Text
-        Else
-            Lblnum2.Text += Btn8.Text
-        End If
+        number_button_event(Btn8.Text)
     End Sub
 
     Private Sub Btn9_Click(sender As Object, e As EventArgs) Handles Btn9.Click
-        clear_button(1)
-        If (ni = 1) Then
-            Lblnum1.Text += Btn9.Text
-        Else
-            Lblnum2.Text += Btn9.Text
-        End If
+        number_button_event(Btn9.Text)
     End Sub
 
     Private Sub Btn4_Click(sender As Object, e As EventArgs) Handles Btn4.Click
-        clear_button(1)
-        If (ni = 1) Then
-            Lblnum1.Text += Btn4.Text
-        Else
-            Lblnum2.Text += Btn4.Text
-        End If
+        number_button_event(Btn4.Text)
     End Sub
 
     Private Sub Btn5_Click(sender As Object, e As EventArgs) Handles Btn5.Click
-        clear_button(1)
-        If (ni = 1) Then
-            Lblnum1.Text += Btn5.Text
-        Else
-            Lblnum2.Text += Btn5.Text
-        End If
+        number_button_event(Btn5.Text)
     End Sub
 
     Private Sub Btn6_Click(sender As Object, e As EventArgs) Handles Btn6.Click
-        clear_button(1)
-        If (ni = 1) Then
-            Lblnum1.Text += Btn6.Text
-        Else
-            Lblnum2.Text += Btn6.Text
-        End If
+        number_button_event(Btn6.Text)
     End Sub
 
     Private Sub Btn1_Click(sender As Object, e As EventArgs) Handles Btn1.Click
-        clear_button(1)
-        If (ni = 1) Then
-            Lblnum1.Text += Btn1.Text
-        Else
-            Lblnum2.Text += Btn1.Text
-        End If
+        number_button_event(Btn1.Text)
     End Sub
 
     Private Sub Btn2_Click(sender As Object, e As EventArgs) Handles Btn2.Click
-        clear_button(1)
-        If (ni = 1) Then
-            Lblnum1.Text += Btn2.Text
-        Else
-            Lblnum2.Text += Btn2.Text
-        End If
+        number_button_event(Btn2.Text)
     End Sub
 
     Private Sub Btn3_Click(sender As Object, e As EventArgs) Handles Btn3.Click
+        number_button_event(Btn3.Text)
+    End Sub
+    Sub number_button_event(ByVal t As String)
         clear_button(1)
         If (ni = 1) Then
-            Lblnum1.Text += Btn3.Text
-        Else
-            Lblnum2.Text += Btn3.Text
+            Lblnum1.Text += t
+        ElseIf (ni = 3) Then
+            Lblnum2.Text += t
         End If
     End Sub
-
     Private Sub Btn0_Click(sender As Object, e As EventArgs) Handles Btn0.Click
-        clear_button(1)
-        If (ni = 1) Then
-            Lblnum1.Text += Btn0.Text
-        Else
-            Lblnum2.Text += Btn0.Text
-        End If
+        number_button_event(Btn0.Text)
     End Sub
 
     Private Sub Btnd_Click(sender As Object, e As EventArgs) Handles Btnd.Click
+        dot_func(Btnd.Text)
+    End Sub
+    Sub dot_func(ByVal t As String)
         clear_button(1)
         If (ni = 1) Then
             Dim find = Lblnum1.Text.IndexOf(".")
             If (find = -1) Then
-                Lblnum1.Text += Btnd.Text
+                Lblnum1.Text += t
             End If
 
         Else
             Dim find = Lblnum2.Text.IndexOf(".")
             If (find = -1) Then
-                Lblnum2.Text += Btnd.Text
+                Lblnum2.Text += t
             End If
         End If
     End Sub
-
     Private Sub Btncle_Click(sender As Object, e As EventArgs) Handles Btncle.Click
+        clear_func()
+    End Sub
+    Sub clear_func()
         clear_button(0)
         If (ni = 1) Then
             Lblnum1.Text = ""
@@ -409,8 +374,7 @@
             Lblnum2.Text = ""
         End If
     End Sub
-
-    Private Sub Btndel_Click(sender As Object, e As EventArgs) Handles Btndel.Click
+    Sub del_func()
         If (ni = 1) Then
             Lblnum1.Text = Lblnum1.Text.Substring(0, Lblnum1.Text.Length - 1)
             If (Lblnum1.Text = "") Then
@@ -426,11 +390,17 @@
             End If
         End If
     End Sub
+    Private Sub Btndel_Click(sender As Object, e As EventArgs) Handles Btndel.Click
+        del_func()
+    End Sub
     Private Sub Btncal_Click(sender As Object, e As EventArgs) Handles Btncal.Click
+        cal_func()
+    End Sub
+    Sub cal_func()
         If (Lblnum1.Text <> "" And Lblnum2.Text <> "" And Lblcal.Text <> "") Then
             If (Lblcal.Text = "%") Then
                 Lblres.Text = CDbl(Lblnum1.Text) Mod CDbl(Lblnum2.Text)
-            ElseIf (lblcal.Text = "*") Then
+            ElseIf (Lblcal.Text = "*") Then
                 Lblres.Text = CDbl(Lblnum1.Text) * CDbl(Lblnum2.Text)
             ElseIf (Lblcal.Text = "/") Then
                 If (CDbl(Lblnum2.Text) = 0) Then
@@ -440,15 +410,15 @@
                 End If
             ElseIf (Lblcal.Text = "-") Then
                 Lblres.Text = CDbl(Lblnum1.Text) - CDbl(Lblnum2.Text)
-            ElseIf (lblcal.Text = "\") Then
+            ElseIf (Lblcal.Text = "\") Then
                 If (CDbl(Lblnum2.Text) = 0) Then
                     Lblres.Text = "Error"
                 Else
                     Lblres.Text = CDbl(Lblnum1.Text) \ CDbl(Lblnum2.Text)
                 End If
-            ElseIf (lblcal.Text = "+") Then
+            ElseIf (Lblcal.Text = "+") Then
                 Lblres.Text = CDbl(Lblnum1.Text) + CDbl(Lblnum2.Text)
-            ElseIf (lblcal.Text = "^") Then
+            ElseIf (Lblcal.Text = "^") Then
                 Lblres.Text = CDbl(Lblnum1.Text) ^ CDbl(Lblnum2.Text)
             Else
                 Lblres.Text = Lblnum1.Text & "" & Lblnum2.Text
@@ -457,4 +427,147 @@
             Lblres.ForeColor = Color.White
         End If
     End Sub
+    Private Sub Form1_KeyDown(sender As Object, e As KeyEventArgs) Handles MyBase.KeyDown
+        If (e.KeyCode = Keys.W) Then
+            start_button()
+            e.Handled = False
+        ElseIf (e.KeyCode = Keys.D1 Or e.KeyCode = Keys.NumPad1) Then
+            If (Btn1.Enabled) Then
+                number_button_event(Btn1.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.D2 Or e.KeyCode = Keys.NumPad2) Then
+            If (Btn2.Enabled) Then
+                number_button_event(Btn2.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.D3 Or e.KeyCode = Keys.NumPad3) Then
+            If (Btn3.Enabled) Then
+                number_button_event(Btn3.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.D4 Or e.KeyCode = Keys.NumPad4) Then
+            If (Btn4.Enabled) Then
+                number_button_event(Btn4.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.D5 Or e.KeyCode = Keys.NumPad5) Then
+            If (Btn5.Enabled) Then
+                number_button_event(Btn5.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.D6 Or e.KeyCode = Keys.NumPad6) Then
+            If (Btn6.Enabled) Then
+                number_button_event(Btn6.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.D7 Or e.KeyCode = Keys.NumPad7) Then
+            If (Btn7.Enabled) Then
+                number_button_event(Btn7.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.D8 Or e.KeyCode = Keys.NumPad8) Then
+            If (Btn8.Enabled) Then
+                number_button_event(Btn8.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.D9 Or e.KeyCode = Keys.NumPad9) Then
+            If (Btn9.Enabled) Then
+                number_button_event(Btn9.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.D0 Or e.KeyCode = Keys.NumPad0) Then
+            If (Btn0.Enabled) Then
+                number_button_event(Btn0.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.OemPeriod) Then
+            If (Btnd.Enabled) Then
+                dot_func(Btnd.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.D And Btnnex.Enabled) Then
+            next_button_func()
+            e.Handled = False
+        ElseIf (e.KeyCode = Keys.A And Btnbac.Enabled) Then
+            back_button_func()
+            e.Handled = False
+        ElseIf (e.KeyCode = Keys.Divide Or e.KeyCode = Keys.OemQuestion) Then
+            If (Btndiv.Enabled) Then
+                op_func(Btndiv.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.Add) Then
+            If (Btnadd.Enabled) Then
+                op_func(Btnadd.Text)
+                e.Handled = False
+            End If
+        ElseIf ((e.KeyCode = Keys.OemMinus) Or (e.KeyCode = Keys.Subtract)) Then
+            If (Btnsup.Enabled) Then
+                op_func(Btnsup.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.Oem5) Then
+            If (Btnind.Enabled) Then
+                op_func(Btnind.Text)
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.S And Btncon.Enabled) Then
+            op_func("_")
+            e.Handled = False
+        ElseIf (e.KeyCode = Keys.Oemplus Or e.Shift) Then
+            If (Btncal.Enabled) Then
+                cal_func()
+                e.Handled = False
+            End If
+
+        ElseIf (e.KeyCode = Keys.X Or e.KeyCode = Keys.Back) Then
+            If (Btndel.Enabled) Then
+                del_func()
+                e.Handled = False
+            End If
+        ElseIf (e.KeyCode = Keys.C And Btncle.Enabled) Then
+            clear_func()
+            e.Handled = False
+        End If
+    End Sub
+    Private Sub Form1_KeyPress(sender As Object, e As KeyPressEventArgs) Handles MyBase.KeyPress
+        If (e.KeyChar = "*"c And Btnmul.Enabled) Then
+            op_func(Btnmul.Text)
+        ElseIf (e.KeyChar = "^"c And Btnexp.Enabled) Then
+            op_func(Btnexp.Text)
+        ElseIf (e.KeyChar = "+"c And Btnadd.Enabled) Then
+            op_func(Btnadd.Text)
+        ElseIf (e.KeyChar = "%"c And Btnmod.Enabled) Then
+            op_func(Btnmod.Text)
+        ElseIf (e.KeyChar = "_"c And Btncon.Enabled) Then
+            op_func("_")
+        End If
+    End Sub
+    Protected Overrides Function ProcessCmdKey(ByRef msg As Message, keyData As Keys) As Boolean
+        Select Case keyData
+            Case Keys.Enter
+                start_button()
+                Return True
+
+            Case Keys.Space
+                If (Btncon.Enabled) Then
+                    op_func("_")
+                End If
+                Return True
+
+            Case Keys.Left
+                If (Btnbac.Enabled) Then
+                    back_button_func()
+                End If
+                Return True
+
+            Case Keys.Right
+                If (Btnnex.Enabled) Then
+                    next_button_func()
+                End If
+                Return True
+        End Select
+        Return MyBase.ProcessCmdKey(msg, keyData)
+    End Function
 End Class
