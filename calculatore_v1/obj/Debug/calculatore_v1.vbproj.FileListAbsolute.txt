@@ -10,3 +10,5 @@ D:\TS1\visual-basic\project\calc\calculatore_v1\calculatore_v1\obj\Debug\calcula
 D:\TS1\visual-basic\project\calc\calculatore_v1\calculatore_v1\obj\Debug\calculatore_v1.exe
 D:\TS1\visual-basic\project\calc\calculatore_v1\calculatore_v1\obj\Debug\calculatore_v1.xml
 D:\TS1\visual-basic\project\calc\calculatore_v1\calculatore_v1\obj\Debug\calculatore_v1.pdb
+D:\TS1\visual-basic\project\calc\calculatore_v1\calculatore_v1\obj\Debug\calculatore_v1.calc_v2.resources
+D:\TS1\visual-basic\project\calc\calculatore_v1\calculatore_v1\obj\Debug\calculatore_v1.calc_v3.resources

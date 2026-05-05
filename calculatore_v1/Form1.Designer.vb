@@ -52,6 +52,8 @@ Partial Class Form1
         Me.Lblcal = New System.Windows.Forms.Label()
         Me.Lblnum1 = New System.Windows.Forms.Label()
         Me.Lblres = New System.Windows.Forms.Label()
+        Me.Btngot = New System.Windows.Forms.Button()
+        Me.Button1 = New System.Windows.Forms.Button()
         Me.Content.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -436,11 +438,37 @@ Partial Class Form1
         Me.Lblres.TabIndex = 24
         Me.Lblres.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
         '
+        'Btngot
+        '
+        Me.Btngot.BackColor = System.Drawing.Color.Green
+        Me.Btngot.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Btngot.ForeColor = System.Drawing.Color.White
+        Me.Btngot.Location = New System.Drawing.Point(564, 21)
+        Me.Btngot.Name = "Btngot"
+        Me.Btngot.Size = New System.Drawing.Size(187, 62)
+        Me.Btngot.TabIndex = 24
+        Me.Btngot.Text = "Go to version 2"
+        Me.Btngot.UseVisualStyleBackColor = False
+        '
+        'Button1
+        '
+        Me.Button1.BackColor = System.Drawing.Color.Green
+        Me.Button1.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Button1.ForeColor = System.Drawing.Color.White
+        Me.Button1.Location = New System.Drawing.Point(564, 89)
+        Me.Button1.Name = "Button1"
+        Me.Button1.Size = New System.Drawing.Size(187, 62)
+        Me.Button1.TabIndex = 25
+        Me.Button1.Text = "Go to version 3"
+        Me.Button1.UseVisualStyleBackColor = False
+        '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(817, 537)
+        Me.Controls.Add(Me.Button1)
+        Me.Controls.Add(Me.Btngot)
         Me.Controls.Add(Me.Content)
         Me.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.KeyPreview = True
@@ -481,4 +509,6 @@ Partial Class Form1
     Friend WithEvents Lblnum2 As Label
     Friend WithEvents Btnnex As Button
     Friend WithEvents Btnbac As Button
+    Friend WithEvents Btngot As Button
+    Friend WithEvents Button1 As Button
 End Class

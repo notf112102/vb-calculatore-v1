@@ -73,6 +73,18 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="calc-v2.Designer.vb">
+      <DependentUpon>calc-v2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="calc-v2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="calc_v3.Designer.vb">
+      <DependentUpon>calc_v3.vb</DependentUpon>
+    </Compile>
+    <Compile Include="calc_v3.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Form1.vb">
       <SubType>Form</SubType>
     </Compile>
@@ -97,6 +109,12 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="calc-v2.resx">
+      <DependentUpon>calc-v2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="calc_v3.resx">
+      <DependentUpon>calc_v3.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.vb</DependentUpon>
     </EmbeddedResource>
