@@ -411,7 +411,7 @@ Partial Class calc_v2
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(800, 526)
+        Me.ClientSize = New System.Drawing.Size(823, 526)
         Me.Controls.Add(Me.Button1)
         Me.Controls.Add(Me.Btngot)
         Me.Controls.Add(Me.Content)

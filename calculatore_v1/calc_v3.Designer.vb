@@ -24,7 +24,6 @@ Partial Class calc_v3
     Private Sub InitializeComponent()
         Me.Content = New System.Windows.Forms.Panel()
         Me.Btncon = New System.Windows.Forms.Button()
-        Me.Lblres = New System.Windows.Forms.TextBox()
         Me.Btnexp = New System.Windows.Forms.Button()
         Me.Lblnum = New System.Windows.Forms.TextBox()
         Me.Btncle = New System.Windows.Forms.Button()
@@ -48,14 +47,15 @@ Partial Class calc_v3
         Me.Btn8 = New System.Windows.Forms.Button()
         Me.Button1 = New System.Windows.Forms.Button()
         Me.Btngot = New System.Windows.Forms.Button()
+        Me.Lblres = New System.Windows.Forms.Label()
         Me.Content.SuspendLayout()
         Me.SuspendLayout()
         '
         'Content
         '
         Me.Content.BackColor = System.Drawing.Color.Black
-        Me.Content.Controls.Add(Me.Btncon)
         Me.Content.Controls.Add(Me.Lblres)
+        Me.Content.Controls.Add(Me.Btncon)
         Me.Content.Controls.Add(Me.Btnexp)
         Me.Content.Controls.Add(Me.Lblnum)
         Me.Content.Controls.Add(Me.Btncle)
@@ -87,21 +87,12 @@ Partial Class calc_v3
         Me.Btncon.BackColor = System.Drawing.Color.Green
         Me.Btncon.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Btncon.ForeColor = System.Drawing.Color.White
-        Me.Btncon.Location = New System.Drawing.Point(3, 370)
+        Me.Btncon.Location = New System.Drawing.Point(3, 372)
         Me.Btncon.Name = "Btncon"
         Me.Btncon.Size = New System.Drawing.Size(173, 50)
         Me.Btncon.TabIndex = 57
         Me.Btncon.Text = "Concat (_)"
         Me.Btncon.UseVisualStyleBackColor = False
-        '
-        'Lblres
-        '
-        Me.Lblres.Enabled = False
-        Me.Lblres.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Lblres.Location = New System.Drawing.Point(3, 50)
-        Me.Lblres.Name = "Lblres"
-        Me.Lblres.Size = New System.Drawing.Size(232, 32)
-        Me.Lblres.TabIndex = 1
         '
         'Btnexp
         '
@@ -140,7 +131,7 @@ Partial Class calc_v3
         Me.Btncal.BackColor = System.Drawing.Color.Blue
         Me.Btncal.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Btncal.ForeColor = System.Drawing.Color.White
-        Me.Btncal.Location = New System.Drawing.Point(182, 369)
+        Me.Btncal.Location = New System.Drawing.Point(182, 371)
         Me.Btncal.Name = "Btncal"
         Me.Btncal.Size = New System.Drawing.Size(50, 50)
         Me.Btncal.TabIndex = 46
@@ -375,6 +366,17 @@ Partial Class calc_v3
         Me.Btngot.Text = "Go to version 2"
         Me.Btngot.UseVisualStyleBackColor = False
         '
+        'Lblres
+        '
+        Me.Lblres.BackColor = System.Drawing.Color.White
+        Me.Lblres.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Lblres.ForeColor = System.Drawing.Color.Black
+        Me.Lblres.Location = New System.Drawing.Point(3, 52)
+        Me.Lblres.Name = "Lblres"
+        Me.Lblres.Size = New System.Drawing.Size(232, 32)
+        Me.Lblres.TabIndex = 29
+        Me.Lblres.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
         'calc_v3
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
@@ -394,7 +396,6 @@ Partial Class calc_v3
     End Sub
 
     Friend WithEvents Content As Panel
-    Friend WithEvents Lblres As TextBox
     Friend WithEvents Lblnum As TextBox
     Friend WithEvents Btncon As Button
     Friend WithEvents Btnexp As Button
@@ -419,4 +420,5 @@ Partial Class calc_v3
     Friend WithEvents Btn8 As Button
     Friend WithEvents Button1 As Button
     Friend WithEvents Btngot As Button
+    Friend WithEvents Lblres As Label
 End Class

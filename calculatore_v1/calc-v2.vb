@@ -515,33 +515,17 @@
     End Sub
     Sub Calculation_button_event()
         Dim str = Lblnum.Text
-        Dim find = str.IndexOf("_")
-        Dim find_exp = str.IndexOf("^")
         Dim My_error As Byte
-        If (find <> -1) Then
-            Dim count_con = 0
-            For i = 0 To str.Length - 1
-                If (str(i) = "_") Then
-                    count_con += 1
-                End If
-            Next
-            For i = 1 To count_con
-                Dim gigi = str.Substring(0, str.IndexOf("_"))
-                Dim fifi = str.Substring(str.IndexOf("_") + 1)
-                str = gigi & fifi
-            Next
-        End If
-        If (find_exp <> -1) Then
-            Dim count_exp As Byte
-            For i = 0 To str.Length - 1
-                If (str(i) = "^") Then
-                    count_exp += 1
-                End If
-            Next
-            For i = 1 To count_exp
-                My_calculation(str, find_exp, arr, "^", My_error)
-            Next
-        End If
+        While (str.IndexOf("_") <> -1)
+            Dim find = str.IndexOf("_")
+            Dim gigi = str.Substring(0, find)
+            Dim fifi = str.Substring(find + 1)
+            str = gigi & fifi
+        End While
+        While (str.IndexOf("^") <> -1)
+            Dim find_exp = str.IndexOf("^")
+            My_calculation(str, find_exp, arr, "^", My_error)
+        End While
         While (str.IndexOf("*") <> -1 Or str.IndexOf("\") <> -1 Or str.IndexOf("/") <> -1 Or str.IndexOf("%") <> -1)
             If (My_error = 0) Then
                 Dim find_mod = str.IndexOf("%")
